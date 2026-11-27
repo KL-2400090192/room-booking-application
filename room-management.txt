@@ -1,0 +1,13 @@
+ROOM MANAGEMENT FEATURE
+
+Feature: Room Management
+
+Room details:
+- Room Number
+- Room Type
+- Room Capacity
+- Room Price
+- Room Availability
+
+This feature allows the administrator to add,
+view, update, and delete rooms.
